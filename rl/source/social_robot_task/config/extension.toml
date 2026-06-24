@@ -1,0 +1,17 @@
+[package]
+version = "0.1.0"
+category = "isaaclab"
+readme = "README.md"
+title = "Social Robot RL Experiments"
+author = "Devadas Vijayan Sheela"
+maintainer = "Devadas Vijayan Sheela"
+description = "IsaacLab RL experiments for the social differential-drive robot with manipulator."
+repository = "https://github.com/isaac-sim/IsaacLab.git"
+keywords = ["isaaclab", "rl", "differential-drive", "mobile-manipulator"]
+
+[dependencies]
+"isaacsim.core.api" = {}
+"omni.kit.uiapp" = {}
+
+[[python.module]]
+name = "social_robot_task"
